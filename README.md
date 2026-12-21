@@ -1,5 +1,7 @@
 # EgoDelta — WACV 2027 code
 
+**Project page:** <https://namhkoh.github.io/WACV2027_EgoDelta/> (paper, presentation video, results and robot videos)
+
 EgoDelta recovers 3D robot action targets from egocentric pre/post scene changes.
 This package comes from `redacted/WACV27-camera-ready` at
 `1659525f888125cfa8bef706c57da1dc0cbe329f`.
